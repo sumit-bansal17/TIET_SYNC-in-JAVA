@@ -1,0 +1,258 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #640000;
+  --color-secondary: #333333;
+  --color-tertiary: #313131;
+  --color-neutral: #E5E7EB;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #333333;
+  --color-background: #FFFFFF;
+  --color-error: #B00020;
+  --color-muted: #F5F1EA;
+}
+
+body {
+  margin: 0;
+  background-color: #FFFFFF;
+  color: #333333;
+  font-family: 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typography Scale according to Thapar Academic Red spec */
+.headline-display {
+  font-family: 'Roboto', sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 48px;
+  letter-spacing: 0px;
+}
+
+.headline-lg {
+  font-family: 'Roboto', sans-serif;
+  font-size: 35px;
+  font-weight: 300;
+  line-height: 40px;
+  letter-spacing: 0.2px;
+}
+
+.headline-md {
+  font-family: 'Roboto', sans-serif;
+  font-size: 31px;
+  font-weight: 300;
+  line-height: 37px;
+  letter-spacing: 0px;
+}
+
+.headline-sm {
+  font-family: 'Roboto', sans-serif;
+  font-size: 27px;
+  font-weight: 300;
+  line-height: 32px;
+  letter-spacing: 0px;
+}
+
+.title-lg {
+  font-family: 'Roboto', sans-serif;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 36px;
+  letter-spacing: 0px;
+}
+
+.title-md {
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+  letter-spacing: 0px;
+}
+
+.body-lg {
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 28px;
+  letter-spacing: 0px;
+}
+
+.body-md {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+
+.body-sm {
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 20px;
+  letter-spacing: 0px;
+}
+
+.label-lg {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0px;
+}
+
+.label-md {
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0px;
+}
+
+.label-sm {
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0px;
+}
+
+/* Formal Academic Components (Squared-off, no flashy pills or blurs) */
+.btn-primary {
+  background-color: #313131;
+  color: #FFFFFF;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  border-radius: 0px;
+  padding: 7px 16px;
+  height: 36px;
+  border: 1px solid #313131;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #333333;
+  border-color: #333333;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #640000;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  border-radius: 0px;
+  padding: 7px 16px;
+  height: 36px;
+  border: 1px solid #640000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 150ms ease;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: rgba(100, 0, 0, 0.05);
+}
+
+.btn-tertiary {
+  background-color: transparent;
+  color: #640000;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  border-radius: 0px;
+  padding: 0px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.btn-tertiary:hover {
+  text-decoration: underline;
+}
+
+.card-academic {
+  background-color: #FFFFFF;
+  color: #333333;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+  padding: 16px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.input-academic {
+  background-color: #FFFFFF;
+  color: #333333;
+  border-radius: 0px;
+  border: 1px solid #E5E7EB;
+  padding: 7px 12px;
+  height: 36px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  outline: none;
+  transition: border-color 150ms ease;
+}
+
+.input-academic:focus {
+  border-color: #640000;
+}
+
+.chip-academic {
+  background-color: #333333;
+  color: #FFFFFF;
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  border-radius: 0px;
+  padding: 4px 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.chip-academic-maroon {
+  background-color: #640000;
+  color: #FFFFFF;
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  border-radius: 0px;
+  padding: 4px 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Custom crisp scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #F3F4F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}

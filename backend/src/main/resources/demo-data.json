@@ -1,0 +1,1138 @@
+{
+  "Department": [
+    {
+      "id": "cmx4uliwa0000v14tsbf4vw66",
+      "name": "CSED",
+      "fullName": "Computer Science & Engineering Department",
+      "code": "CSE"
+    },
+    {
+      "id": "cmx4uliwc0001v14tdr455q80",
+      "name": "Electronics",
+      "fullName": "Electronics & Communication Engineering",
+      "code": "ECE"
+    },
+    {
+      "id": "cmx4uliwd0002v14tljjcu89p",
+      "name": "Mechanical",
+      "fullName": "Mechanical Engineering Department",
+      "code": "MEC"
+    },
+    {
+      "id": "cmx4uliwd0003v14t3llvwu3m",
+      "name": "Mathematics",
+      "fullName": "Department of Mathematics & Data Science",
+      "code": "MTH"
+    },
+    {
+      "id": "cmx4uliwe0004v14tksfsew40",
+      "name": "Physics",
+      "fullName": "Department of Applied Physics",
+      "code": "PHY"
+    },
+    {
+      "id": "cmx4uliwf0005v14tt0a82qgw",
+      "name": "Civil",
+      "fullName": "Civil Engineering Department",
+      "code": "CIV"
+    },
+    {
+      "id": "cmx4uliwf0006v14tlvg5gwsc",
+      "name": "Electrical",
+      "fullName": "Electrical & Instrumentation Department",
+      "code": "EIE"
+    },
+    {
+      "id": "cmx4uliwg0007v14tuasnlrzl",
+      "name": "Chemical",
+      "fullName": "Chemical Engineering Department",
+      "code": "CHE"
+    },
+    {
+      "id": "cmx4uliwh0008v14t0z78ir3g",
+      "name": "Biotechnology",
+      "fullName": "Department of Biotechnology",
+      "code": "BIO"
+    },
+    {
+      "id": "cmx4uliwh0009v14t80u1jsws",
+      "name": "Humanities",
+      "fullName": "School of Humanities and Social Sciences",
+      "code": "HSS"
+    }
+  ],
+  "Classroom": [
+    {
+      "id": "cmx4uliwj000av14tsqaqripj",
+      "name": "Lecture Theatre 101",
+      "block": "Block B",
+      "floor": "Ground Floor",
+      "capacity": 180,
+      "code": "LT101",
+      "type": "LECTURE_HALL",
+      "imageUrl": "https://images.unsplash.com/photo-1577495508048-b635879837f1?w=600&auto=format&fit=crop&q=80",
+      "location": "Academic Central • Room LT-101",
+      "amenities": "[\"Central Air Conditioned\",\"Dual Smart Projectors\",\"Acoustic Soundproofing\",\"Tiered Seating\"]",
+      "directions": "Enter Block B via Main Foyer, take the central corridor straight. LT 101 is on your left opposite Dean Office."
+    },
+    {
+      "id": "cmx4uliwj000bv14tg65b297z",
+      "name": "Lecture Theatre 102",
+      "block": "Block B",
+      "floor": "Ground Floor",
+      "capacity": 180,
+      "code": "LT102",
+      "type": "LECTURE_HALL",
+      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&auto=format&fit=crop&q=80",
+      "location": "Academic Central • Room LT-102",
+      "amenities": "[\"Central Air Conditioned\",\"Smart Display\",\"Microphone System\",\"Wheelchair Ramp\"]",
+      "directions": "Adjacent to LT 101 in Block B, directly facing the open green courtyard."
+    },
+    {
+      "id": "cmx4uliwk000cv14tx64c2bax",
+      "name": "Lecture Pavilion 104",
+      "block": "Lecture Hall",
+      "floor": "First Floor",
+      "capacity": 220,
+      "code": "LP104",
+      "type": "LECTURE_HALL",
+      "imageUrl": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&auto=format&fit=crop&q=80",
+      "location": "Lecture Pavilion • Room LP-104",
+      "amenities": "[\"Wide Presentation Wall\",\"Wireless Mic\",\"Tiered Amphitheatre\",\"High-Speed Wi-Fi\"]",
+      "directions": "Enter LP building, ascend Staircase 2 near the central fountain. Room 104 is on the East Wing."
+    },
+    {
+      "id": "cmx4uliwl000dv14t9h9a1xa7",
+      "name": "Advanced Systems & OS Lab",
+      "block": "CSED",
+      "floor": "Second Floor",
+      "capacity": 65,
+      "code": "CSL03",
+      "type": "LAB",
+      "imageUrl": "https://images.unsplash.com/photo-1562774053-701939374585?w=600&auto=format&fit=crop&q=80",
+      "location": "CSED Block C • Room C-204",
+      "amenities": "[\"65 High-End Workstations\",\"Dual Monitor Setup\",\"Server Rack Access\",\"Dedicated UPS Power\"]",
+      "directions": "Take Elevator 1 in Block C to Floor 2. Exit right and follow the glass computing corridor."
+    },
+    {
+      "id": "cmx4uliwl000ev14tc8wjjw9f",
+      "name": "Tan Auditorium Hall",
+      "block": "Block TAN",
+      "floor": "Ground Floor",
+      "capacity": 350,
+      "code": "TAN01",
+      "type": "LECTURE_HALL",
+      "imageUrl": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&auto=format&fit=crop&q=80",
+      "location": "Tan Auditorium Complex • Main Auditorium",
+      "amenities": "[\"Full Stage & Lighting\",\"Cinema Grade Projection\",\"Central AC\",\"Green Room\"]",
+      "directions": "Main entrance facing the Central Library Lawn. Direct ground-level auditorium foyer access."
+    },
+    {
+      "id": "cmx4uliwm000fv14tqc65jezd",
+      "name": "Workshop Room W-103",
+      "block": "Lab",
+      "floor": "Ground Floor",
+      "capacity": 50,
+      "code": "W103",
+      "type": "LAB",
+      "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&auto=format&fit=crop&q=80",
+      "location": "Mechanical Workshop • Room W-103",
+      "amenities": "[\"Industrial Test Benches\",\"Precision Lathes\",\"Safety Ventilation\",\"First Aid Station\"]",
+      "directions": "Walk past Block A to the Western Workshop compound. W-103 is located in the Central Machine Bay."
+    },
+    {
+      "id": "cmx4uliwn000gv14tcnuyl1eh",
+      "name": "Network & IoT Laboratory",
+      "block": "CSED",
+      "floor": "Third Floor",
+      "capacity": 60,
+      "code": "CSL05",
+      "type": "LAB",
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&auto=format&fit=crop&q=80",
+      "location": "CSED Block C • Room C-310",
+      "amenities": "[\"Cisco Routers\",\"Raspberry Pi Kits\",\"Oscilloscopes\",\"High-Speed LAN\"]",
+      "directions": "Block C 3rd floor, directly across from the elevator."
+    },
+    {
+      "id": "cmx4uliwn000hv14ts6p8ke7a",
+      "name": "VLSI Design Studio",
+      "block": "Block E",
+      "floor": "First Floor",
+      "capacity": 45,
+      "code": "ECL02",
+      "type": "LAB",
+      "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&auto=format&fit=crop&q=80",
+      "location": "Electronics Wing • Room EC-108",
+      "amenities": "[\"Cadence EDA Suite\",\"FPGA Kits\",\"Logic Analyzers\",\"Clean Room Access\"]",
+      "directions": "Block E first floor, turn left past the department head office."
+    },
+    {
+      "id": "cmx4uliwo000iv14to8a6p0d8",
+      "name": "Applied Optics & Laser Lab",
+      "block": "Block PHY",
+      "floor": "Second Floor",
+      "capacity": 40,
+      "code": "PHL01",
+      "type": "LAB",
+      "imageUrl": "https://images.unsplash.com/photo-1507668077129-56e32842fceb?w=600&auto=format&fit=crop&q=80",
+      "location": "Physics Block • Room PH-201",
+      "amenities": "[\"Darkroom Enclosure\",\"Helium-Neon Lasers\",\"Spectrometers\",\"Optical Benches\"]",
+      "directions": "Science Block 2nd floor, North corridor."
+    },
+    {
+      "id": "cmx4uliwp000jv14tck36irot",
+      "name": "Seminar Hall S-202",
+      "block": "Block A",
+      "floor": "Second Floor",
+      "capacity": 120,
+      "code": "SH202",
+      "type": "CLASSROOM",
+      "imageUrl": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&auto=format&fit=crop&q=80",
+      "location": "Main Administrative Block • Room A-202",
+      "amenities": "[\"Smart Board\",\"Surround Sound\",\"Podium Mic\",\"Video Conference\"]",
+      "directions": "Central staircase Block A, directly opposite conference room."
+    },
+    {
+      "id": "cmx4uliwp000kv14titbydb4f",
+      "name": "Computation & Statistics Room",
+      "block": "Block MTH",
+      "floor": "Ground Floor",
+      "capacity": 55,
+      "code": "MTH101",
+      "type": "CLASSROOM",
+      "imageUrl": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&auto=format&fit=crop&q=80",
+      "location": "Mathematics Block • Room M-101",
+      "amenities": "[\"MATLAB Workstations\",\"Projection System\",\"Ergonomic Seating\"]",
+      "directions": "Mathematics Wing ground floor entrance."
+    },
+    {
+      "id": "cmx4uliwq000lv14tsfg2m3pj",
+      "name": "Fluid Mechanics Lab",
+      "block": "Lab",
+      "floor": "Ground Floor",
+      "capacity": 50,
+      "code": "MEL02",
+      "type": "LAB",
+      "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&auto=format&fit=crop&q=80",
+      "location": "Mechanical Heavy Labs • Room M-004",
+      "amenities": "[\"Wind Tunnel\",\"Hydraulic Test Bench\",\"Viscometers\",\"Safety Goggles\"]",
+      "directions": "South end of Mechanical Workshop compound."
+    }
+  ],
+  "User": [
+    {
+      "id": "usr_admin_demo",
+      "name": "Dean Academic Administration",
+      "email": "admin@demo.com",
+      "role": "ADMIN",
+      "avatarUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 0
+    },
+    {
+      "id": "usr_student_demo",
+      "name": "Sumit Bansal",
+      "email": "student@demo.com",
+      "role": "STUDENT",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 4
+    },
+    {
+      "id": "usr_student_2",
+      "name": "Priya Narang",
+      "email": "pnarang_be23@thapar.edu",
+      "role": "STUDENT",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 5
+    },
+    {
+      "id": "usr_student_3",
+      "name": "Akash Verma",
+      "email": "akash.verma@thapar.edu",
+      "role": "STUDENT",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 5
+    },
+    {
+      "id": "usr_prof_demo",
+      "name": "Dr. Rajesh Kumar",
+      "email": "professor@demo.com",
+      "role": "PROFESSOR",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 6
+    },
+    {
+      "id": "usr_prof_2",
+      "name": "Dr. Sunita Bansal",
+      "email": "sbansal@thapar.edu",
+      "role": "PROFESSOR",
+      "avatarUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 7
+    },
+    {
+      "id": "usr_prof_3",
+      "name": "Dr. Vikramaditya",
+      "email": "vikram.aditya@thapar.edu",
+      "role": "PROFESSOR",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 8
+    },
+    {
+      "id": "usr_prof_4",
+      "name": "Dr. Meenakshi Sharma",
+      "email": "msharma@thapar.edu",
+      "role": "PROFESSOR",
+      "avatarUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 9
+    },
+    {
+      "id": "usr_prof_5",
+      "name": "Dr. Harpreet Singh",
+      "email": "hsingh@thapar.edu",
+      "role": "PROFESSOR",
+      "avatarUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 9
+    },
+    {
+      "id": "usr_prof_6",
+      "name": "Dr. Kuldeep Sharma",
+      "email": "kculdeep@thapar.edu",
+      "role": "PROFESSOR",
+      "avatarUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 10
+    },
+    {
+      "id": "usr_prof_7",
+      "name": "Dr. Amanpreet Kaur",
+      "email": "akaur@thapar.edu",
+      "role": "PROFESSOR",
+      "avatarUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 11
+    },
+    {
+      "id": "usr_prof_8",
+      "name": "Dr. Rohit Gupta",
+      "email": "rgupta@thapar.edu",
+      "role": "PROFESSOR",
+      "avatarUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 12
+    },
+    {
+      "id": "usr_prof_9",
+      "name": "Dr. Shalini Chopra",
+      "email": "schopra@thapar.edu",
+      "role": "PROFESSOR",
+      "avatarUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 12
+    },
+    {
+      "id": "usr_prof_10",
+      "name": "Dr. Vivek Mehta",
+      "email": "vmehta@thapar.edu",
+      "role": "PROFESSOR",
+      "avatarUrl": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150&auto=format&fit=crop&q=80",
+      "status": "ACTIVE",
+      "createdAt": 13
+    }
+  ],
+  "StudentProfile": [
+    {
+      "id": "cmx4uliwu000mv14tasxq66k7",
+      "userId": "usr_student_demo",
+      "rollNo": "102303492",
+      "branch": "Computer Science & Engineering",
+      "year": "3rd Year (Batch 2023-2027)"
+    },
+    {
+      "id": "cmx4uliwv000nv14t0o2q5gdi",
+      "userId": "usr_student_2",
+      "rollNo": "102303112",
+      "branch": "Computer Science & Engineering",
+      "year": "3rd Year (Batch 2023-2027)"
+    },
+    {
+      "id": "cmx4uliww000ov14tefjy03df",
+      "userId": "usr_student_3",
+      "rollNo": "102303501",
+      "branch": "Electronics & Communication",
+      "year": "3rd Year (Batch 2023-2027)"
+    }
+  ],
+  "ProfessorProfile": [
+    {
+      "id": "cmx4uliwx000qv14ty44ll32c",
+      "userId": "usr_prof_demo",
+      "teacherCode": "TCH-CSE-01",
+      "departmentId": "cmx4uliwa0000v14tsbf4vw66",
+      "designation": "ASSOCIATE",
+      "officeLocation": "Cabin C-314, Block C (3rd Floor)",
+      "bio": "Senior researcher in Distributed Operating Systems, Cloud Virtualization, and Systems Performance.",
+      "researchAreas": "Distributed Systems, Linux Kernel, Cloud Performance",
+      "isOnline": true
+    },
+    {
+      "id": "cmx4uliwy000uv14t9l0sdt96",
+      "userId": "usr_prof_2",
+      "teacherCode": "TCH-CSE-02",
+      "departmentId": "cmx4uliwa0000v14tsbf4vw66",
+      "designation": "PROFESSOR",
+      "officeLocation": "Cabin C-201, Block C (2nd Floor)",
+      "bio": "Head of Computer Networks Laboratory. Specializing in Software-Defined Networking and Sensor Grids.",
+      "researchAreas": "Software Defined Networks, IoT, Wireless Grids",
+      "isOnline": true
+    },
+    {
+      "id": "cmx4uliwy000yv14tfketjzog",
+      "userId": "usr_prof_3",
+      "teacherCode": "TCH-ECE-04",
+      "departmentId": "cmx4uliwc0001v14tdr455q80",
+      "designation": "ASSISTANT",
+      "officeLocation": "Cabin EC-112, Block E (1st Floor)",
+      "bio": "Focuses on VLSI design, semiconductor devices, and embedded edge compute platforms.",
+      "researchAreas": "VLSI Architectures, Microcontrollers, Analog Circuits",
+      "isOnline": false
+    },
+    {
+      "id": "cmx4uliwz0012v14t0ifjupgv",
+      "userId": "usr_prof_4",
+      "teacherCode": "TCH-MTH-01",
+      "departmentId": "cmx4uliwd0003v14t3llvwu3m",
+      "designation": "ASSOCIATE",
+      "officeLocation": "Cabin M-205, Main Academic Wing",
+      "bio": "Graph theory, combinatorial algorithms, and discrete linear algebraic analysis.",
+      "researchAreas": "Linear Algebra, Graph Theory, Numerical Analysis",
+      "isOnline": true
+    },
+    {
+      "id": "cmx4ulix00016v14txul6vahx",
+      "userId": "usr_prof_5",
+      "teacherCode": "TCH-MEC-03",
+      "departmentId": "cmx4uliwd0002v14tljjcu89p",
+      "designation": "PROFESSOR",
+      "officeLocation": "Cabin ME-108, Workshop Block",
+      "bio": "Advanced manufacturing, thermal analysis, and surface engineering laboratory.",
+      "researchAreas": "Thermal Spray Coatings, CAD/CAM, Surface Tribology",
+      "isOnline": true
+    },
+    {
+      "id": "cmx4ulix1001av14t7zzy5jy3",
+      "userId": "usr_prof_6",
+      "teacherCode": "TCH-PHY-02",
+      "departmentId": "cmx4uliwe0004v14tksfsew40",
+      "designation": "ASSOCIATE",
+      "officeLocation": "Cabin PH-204, Science Block",
+      "bio": "Laser spectroscopy, optics, and solid-state materials.",
+      "researchAreas": "Optics, Laser Spectroscopy, Quantum Materials",
+      "isOnline": true
+    },
+    {
+      "id": "cmx4ulix2001ev14tubdkwtgj",
+      "userId": "usr_prof_7",
+      "teacherCode": "TCH-CSE-07",
+      "departmentId": "cmx4uliwa0000v14tsbf4vw66",
+      "designation": "ASSOCIATE",
+      "officeLocation": "Cabin C-115, Block C (1st Floor)",
+      "bio": "Database Systems, Information Retrieval, and Knowledge Graphs.",
+      "researchAreas": "Relational DB, NoSQL, Vector Embeddings",
+      "isOnline": true
+    },
+    {
+      "id": "cmx4ulix2001hv14t4h8idnak",
+      "userId": "usr_prof_8",
+      "teacherCode": "TCH-CIV-01",
+      "departmentId": "cmx4uliwf0005v14tt0a82qgw",
+      "designation": "PROFESSOR",
+      "officeLocation": "Cabin CV-102, Civil Wing",
+      "bio": "Structural engineering, seismic analysis, and resilient concrete materials.",
+      "researchAreas": "Structural Dynamics, Earthquake Engineering",
+      "isOnline": false
+    },
+    {
+      "id": "cmx4ulix3001kv14tfh7t06fq",
+      "userId": "usr_prof_9",
+      "teacherCode": "TCH-CHE-02",
+      "departmentId": "cmx4uliwg0007v14tuasnlrzl",
+      "designation": "ASSISTANT",
+      "officeLocation": "Cabin CH-204, Chemical Block",
+      "bio": "Biofuel synthesis, process intensification, and reaction kinetics.",
+      "researchAreas": "Catalysis, Green Chemistry, Reactor Design",
+      "isOnline": true
+    },
+    {
+      "id": "cmx4ulix4001nv14td76qw3nc",
+      "userId": "usr_prof_10",
+      "teacherCode": "TCH-BIO-01",
+      "departmentId": "cmx4uliwh0008v14t0z78ir3g",
+      "designation": "ASSOCIATE",
+      "officeLocation": "Cabin BT-301, Bio Annex",
+      "bio": "Computational biology, genetic sequencing algorithms, and molecular modelling.",
+      "researchAreas": "Bioinformatics, CRISPR, Proteomics",
+      "isOnline": true
+    }
+  ],
+  "OfficeHour": [
+    {
+      "id": "cmx4uliwx000rv14tce7ndxlq",
+      "professorId": "cmx4uliwx000qv14ty44ll32c",
+      "day": 0,
+      "dayName": "Monday",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4uliwx000sv14t499z40n9",
+      "professorId": "cmx4uliwx000qv14ty44ll32c",
+      "day": 2,
+      "dayName": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4uliwy000vv14tybcaul0s",
+      "professorId": "cmx4uliwy000uv14t9l0sdt96",
+      "day": 1,
+      "dayName": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "13:30",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4uliwy000wv14tiotr35xn",
+      "professorId": "cmx4uliwy000uv14t9l0sdt96",
+      "day": 3,
+      "dayName": "Thursday",
+      "startTime": "11:30",
+      "endTime": "13:30",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4uliwy000zv14twvfbeksd",
+      "professorId": "cmx4uliwy000yv14tfketjzog",
+      "day": 0,
+      "dayName": "Monday",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4uliwy0010v14td2nizsfd",
+      "professorId": "cmx4uliwy000yv14tfketjzog",
+      "day": 4,
+      "dayName": "Friday",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4uliwz0013v14tev1t1ukt",
+      "professorId": "cmx4uliwz0012v14t0ifjupgv",
+      "day": 2,
+      "dayName": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4uliwz0014v14tsnafz9i0",
+      "professorId": "cmx4uliwz0012v14t0ifjupgv",
+      "day": 4,
+      "dayName": "Friday",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4ulix00017v14t1kbwi0u9",
+      "professorId": "cmx4ulix00016v14txul6vahx",
+      "day": 1,
+      "dayName": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "16:30",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4ulix00018v14thb1v4au4",
+      "professorId": "cmx4ulix00016v14txul6vahx",
+      "day": 4,
+      "dayName": "Friday",
+      "startTime": "15:00",
+      "endTime": "16:30",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4ulix1001bv14tmu46hrri",
+      "professorId": "cmx4ulix1001av14t7zzy5jy3",
+      "day": 0,
+      "dayName": "Monday",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4ulix1001cv14tv8b41kw9",
+      "professorId": "cmx4ulix1001av14t7zzy5jy3",
+      "day": 3,
+      "dayName": "Thursday",
+      "startTime": "14:00",
+      "endTime": "15:30",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4ulix2001fv14txmbgftku",
+      "professorId": "cmx4ulix2001ev14tubdkwtgj",
+      "day": 1,
+      "dayName": "Tuesday",
+      "startTime": "10:00",
+      "endTime": "12:00",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4ulix2001iv14ty1arg288",
+      "professorId": "cmx4ulix2001hv14t4h8idnak",
+      "day": 3,
+      "dayName": "Thursday",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4ulix3001lv14ttozef39e",
+      "professorId": "cmx4ulix3001kv14tfh7t06fq",
+      "day": 4,
+      "dayName": "Friday",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "isAvailable": true
+    },
+    {
+      "id": "cmx4ulix4001ov14twcoepjqm",
+      "professorId": "cmx4ulix4001nv14td76qw3nc",
+      "day": 0,
+      "dayName": "Monday",
+      "startTime": "11:00",
+      "endTime": "12:30",
+      "isAvailable": true
+    }
+  ],
+  "BlockedDate": [],
+  "TimetableEntry": [
+    {
+      "id": "cmx4ulix5001qv14tg9lcaqlg",
+      "ownerId": "usr_student_demo",
+      "day": 0,
+      "dayName": "Monday",
+      "periodIndex": 1,
+      "timeSlot": "8:50-9:40",
+      "subject": "UCS405: Operating Systems",
+      "roomId": "cmx4uliwj000av14tsqaqripj",
+      "roomName": "LT 101",
+      "professorName": "Dr. Rajesh Kumar",
+      "color": "#640000"
+    },
+    {
+      "id": "cmx4ulix5001sv14t71gkxfrk",
+      "ownerId": "usr_student_demo",
+      "day": 0,
+      "dayName": "Monday",
+      "periodIndex": 3,
+      "timeSlot": "10:30-11:20",
+      "subject": "UCS414: Computer Networks",
+      "roomId": "cmx4uliwk000cv14tx64c2bax",
+      "roomName": "LP 104",
+      "professorName": "Dr. Sunita Bansal",
+      "color": "#313131"
+    },
+    {
+      "id": "cmx4ulix6001uv14tdtblk6wx",
+      "ownerId": "usr_student_demo",
+      "day": 0,
+      "dayName": "Monday",
+      "periodIndex": 4,
+      "timeSlot": "11:20-12:10",
+      "subject": "UCS405: OS Lab",
+      "roomId": "cmx4uliwl000dv14t9h9a1xa7",
+      "roomName": "CS Lab 3",
+      "professorName": "Dr. Rajesh Kumar",
+      "color": "#640000"
+    },
+    {
+      "id": "cmx4ulix7001wv14tuikshezq",
+      "ownerId": "usr_student_demo",
+      "day": 0,
+      "dayName": "Monday",
+      "periodIndex": 5,
+      "timeSlot": "12:10-1:00",
+      "subject": "UCS405: OS Lab (Contd.)",
+      "roomId": "cmx4uliwl000dv14t9h9a1xa7",
+      "roomName": "CS Lab 3",
+      "professorName": "Dr. Rajesh Kumar",
+      "color": "#640000"
+    },
+    {
+      "id": "cmx4ulix7001yv14tm5jodehd",
+      "ownerId": "usr_student_demo",
+      "day": 1,
+      "dayName": "Tuesday",
+      "periodIndex": 2,
+      "timeSlot": "9:40-10:30",
+      "subject": "UCS310: Database Systems",
+      "roomId": "cmx4uliwj000bv14tg65b297z",
+      "roomName": "LT 102",
+      "professorName": "Dr. Amanpreet Kaur",
+      "color": "#313131"
+    },
+    {
+      "id": "cmx4ulix80020v14tbdcsrqys",
+      "ownerId": "usr_student_demo",
+      "day": 1,
+      "dayName": "Tuesday",
+      "periodIndex": 4,
+      "timeSlot": "11:20-12:10",
+      "subject": "UEC401: Analog Electronics",
+      "roomId": "cmx4uliwj000av14tsqaqripj",
+      "roomName": "LT 101",
+      "professorName": "Dr. Vikramaditya",
+      "color": "#640000"
+    },
+    {
+      "id": "cmx4ulix90022v14tf9lvprqk",
+      "ownerId": "usr_student_demo",
+      "day": 2,
+      "dayName": "Wednesday",
+      "periodIndex": 1,
+      "timeSlot": "8:50-9:40",
+      "subject": "UCS414: Computer Networks",
+      "roomId": "cmx4uliwk000cv14tx64c2bax",
+      "roomName": "LP 104",
+      "professorName": "Dr. Sunita Bansal",
+      "color": "#313131"
+    },
+    {
+      "id": "cmx4ulix90024v14teikcb0pw",
+      "ownerId": "usr_student_demo",
+      "day": 2,
+      "dayName": "Wednesday",
+      "periodIndex": 3,
+      "timeSlot": "10:30-11:20",
+      "subject": "UCS405: Operating Systems",
+      "roomId": "cmx4uliwj000av14tsqaqripj",
+      "roomName": "LT 101",
+      "professorName": "Dr. Rajesh Kumar",
+      "color": "#640000"
+    },
+    {
+      "id": "cmx4ulixa0026v14tnjdipxml",
+      "ownerId": "usr_student_demo",
+      "day": 3,
+      "dayName": "Thursday",
+      "periodIndex": 2,
+      "timeSlot": "9:40-10:30",
+      "subject": "UMA010: Mathematics II",
+      "roomId": "cmx4uliwj000av14tsqaqripj",
+      "roomName": "LT 101",
+      "professorName": "Dr. Meenakshi Sharma",
+      "color": "#313131"
+    },
+    {
+      "id": "cmx4ulixa0028v14trgbnqiu2",
+      "ownerId": "usr_student_demo",
+      "day": 4,
+      "dayName": "Friday",
+      "periodIndex": 3,
+      "timeSlot": "10:30-11:20",
+      "subject": "UEC401: Analog Electronics",
+      "roomId": "cmx4uliwj000bv14tg65b297z",
+      "roomName": "LT 102",
+      "professorName": "Dr. Vikramaditya",
+      "color": "#640000"
+    },
+    {
+      "id": "cmx4ulixb002av14tzurpkzbb",
+      "ownerId": "usr_prof_demo",
+      "day": 0,
+      "dayName": "Monday",
+      "periodIndex": 1,
+      "timeSlot": "8:50-9:40",
+      "subject": "UCS405: Operating Systems (Lect.)",
+      "roomId": "cmx4uliwj000av14tsqaqripj",
+      "roomName": "LT 101",
+      "professorName": null,
+      "color": "#640000"
+    },
+    {
+      "id": "cmx4ulixc002cv14tmbed1gu2",
+      "ownerId": "usr_prof_demo",
+      "day": 0,
+      "dayName": "Monday",
+      "periodIndex": 4,
+      "timeSlot": "11:20-12:10",
+      "subject": "UCS405: OS Lab (Sec A)",
+      "roomId": "cmx4uliwl000dv14t9h9a1xa7",
+      "roomName": "CS Lab 3",
+      "professorName": null,
+      "color": "#313131"
+    },
+    {
+      "id": "cmx4ulixc002ev14trg7sfr11",
+      "ownerId": "usr_prof_demo",
+      "day": 0,
+      "dayName": "Monday",
+      "periodIndex": 5,
+      "timeSlot": "12:10-1:00",
+      "subject": "UCS405: OS Lab (Sec A)",
+      "roomId": "cmx4uliwl000dv14t9h9a1xa7",
+      "roomName": "CS Lab 3",
+      "professorName": null,
+      "color": "#313131"
+    },
+    {
+      "id": "cmx4ulixd002gv14tfxaqvssm",
+      "ownerId": "usr_prof_demo",
+      "day": 0,
+      "dayName": "Monday",
+      "periodIndex": 9,
+      "timeSlot": "3:30-4:20",
+      "subject": "Department Academic Meeting",
+      "roomId": "cmx4uliwj000bv14tg65b297z",
+      "roomName": "Conference Room",
+      "professorName": null,
+      "color": "#313131"
+    },
+    {
+      "id": "cmx4ulixd002iv14t9t9b066r",
+      "ownerId": "usr_prof_demo",
+      "day": 2,
+      "dayName": "Wednesday",
+      "periodIndex": 3,
+      "timeSlot": "10:30-11:20",
+      "subject": "UCS405: Operating Systems (Lect.)",
+      "roomId": "cmx4uliwj000av14tsqaqripj",
+      "roomName": "LT 101",
+      "professorName": null,
+      "color": "#640000"
+    },
+    {
+      "id": "cmx4ulixe002kv14t664lfy8w",
+      "ownerId": "usr_prof_demo",
+      "day": 2,
+      "dayName": "Wednesday",
+      "periodIndex": 8,
+      "timeSlot": "2:40-3:30",
+      "subject": "PG Thesis Guidance Slot",
+      "roomId": "cmx4uliwl000dv14t9h9a1xa7",
+      "roomName": "Lab C-204",
+      "professorName": null,
+      "color": "#640000"
+    },
+    {
+      "id": "cmx4ulixe002mv14tjqdwl9zk",
+      "ownerId": "usr_prof_demo",
+      "day": 4,
+      "dayName": "Friday",
+      "periodIndex": 4,
+      "timeSlot": "11:20-12:10",
+      "subject": "UCS405: Operating Systems (Tutorial)",
+      "roomId": "cmx4uliwj000av14tsqaqripj",
+      "roomName": "LT 101",
+      "professorName": null,
+      "color": "#640000"
+    }
+  ],
+  "MeetingRequest": [
+    {
+      "id": "req-1",
+      "studentId": "usr_student_demo",
+      "professorId": "usr_prof_demo",
+      "date": "2026-11-30",
+      "startTime": "15:30",
+      "endTime": "16:20",
+      "timeSlot": "3:30-4:20",
+      "reason": "UCS405 OS Assignment 3 Doubt Consultation regarding Peterson algorithm race conditions and kernel mutexes.",
+      "meetingType": "DOUBT",
+      "attachmentUrl": null,
+      "attachmentName": null,
+      "attachmentSize": 0.0,
+      "status": "ACCEPTED",
+      "professorRemark": "Approved. Please bring your draft code logic to Cabin C-314.",
+      "proposedDate": null,
+      "proposedStart": null,
+      "proposedEnd": null,
+      "proposedSlot": null,
+      "createdAt": 25,
+      "updatedAt": 25
+    },
+    {
+      "id": "req-2",
+      "studentId": "usr_student_demo",
+      "professorId": "usr_prof_2",
+      "date": "2026-12-01",
+      "startTime": "11:20",
+      "endTime": "12:10",
+      "timeSlot": "11:20-12:10",
+      "reason": "Discussion regarding Capstone Project Proposal on Software-Defined Network flow balancing.",
+      "meetingType": "PROJECT",
+      "attachmentUrl": "/uploads/sample_project_synopsis.pdf",
+      "attachmentName": "sdn_project_synopsis.pdf",
+      "attachmentSize": 1.8,
+      "status": "PENDING",
+      "professorRemark": null,
+      "proposedDate": null,
+      "proposedStart": null,
+      "proposedEnd": null,
+      "proposedSlot": null,
+      "createdAt": 25,
+      "updatedAt": 25
+    },
+    {
+      "id": "req-3",
+      "studentId": "usr_student_2",
+      "professorId": "usr_prof_demo",
+      "date": "2026-12-02",
+      "startTime": "16:20",
+      "endTime": "17:10",
+      "timeSlot": "4:20-5:10",
+      "reason": "Guidance on Distributed Systems Virtualization paper review.",
+      "meetingType": "GUIDANCE",
+      "attachmentUrl": null,
+      "attachmentName": null,
+      "attachmentSize": 0.0,
+      "status": "PENDING",
+      "professorRemark": null,
+      "proposedDate": null,
+      "proposedStart": null,
+      "proposedEnd": null,
+      "proposedSlot": null,
+      "createdAt": 26,
+      "updatedAt": 26
+    },
+    {
+      "id": "req-4",
+      "studentId": "usr_student_3",
+      "professorId": "usr_prof_3",
+      "date": "2026-11-28",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "timeSlot": "4:20-5:10",
+      "reason": "VLSI laboratory breadboard testing query and timing diagram setup.",
+      "meetingType": "DOUBT",
+      "attachmentUrl": null,
+      "attachmentName": null,
+      "attachmentSize": 0.0,
+      "status": "REJECTED",
+      "professorRemark": "Unable to take doubts during this slot due to departmental audit. Please reschedule for next week.",
+      "proposedDate": null,
+      "proposedStart": null,
+      "proposedEnd": null,
+      "proposedSlot": null,
+      "createdAt": 27,
+      "updatedAt": 27
+    }
+  ],
+  "Task": [
+    {
+      "id": "cmx4ulixi002ov14tmeggg5fu",
+      "userId": "usr_student_demo",
+      "title": "Submit OS Assignment 3 (Process Scheduling)",
+      "done": false,
+      "dueDate": "Due tomorrow at 11:59 PM • UCS405",
+      "category": "Assignment",
+      "createdAt": 28
+    },
+    {
+      "id": "cmx4ulixj002qv14tz2nl9je8",
+      "userId": "usr_student_demo",
+      "title": "Prepare Socket Programming Lab Report",
+      "done": false,
+      "dueDate": "CN Lab prep • UCS414",
+      "category": "Lab",
+      "createdAt": 28
+    },
+    {
+      "id": "cmx4ulixj002sv14tfv5g9zjj",
+      "userId": "usr_student_demo",
+      "title": "Revise BCNF Normalization Theorems",
+      "done": true,
+      "dueDate": "DBMS Mid-Sem review • UCS310",
+      "category": "Revision",
+      "createdAt": 29
+    },
+    {
+      "id": "cmx4ulixk002uv14tha8viecu",
+      "userId": "usr_prof_demo",
+      "title": "Submit Mid-Sem Question Paper to Dean Office",
+      "done": false,
+      "dueDate": "Confidential Exam Branch envelope",
+      "category": "Exam",
+      "createdAt": 30
+    },
+    {
+      "id": "cmx4ulixk002wv14t1ajc0ope",
+      "userId": "usr_prof_demo",
+      "title": "Upload Unit 3 Lecture Slides to Portal",
+      "done": true,
+      "dueDate": "UCS405 Virtual Memory",
+      "category": "Course",
+      "createdAt": 30
+    }
+  ],
+  "Note": [
+    {
+      "id": "cmx4ulixl002yv14tnfrauida",
+      "userId": "usr_student_demo",
+      "title": "OS Mid-Sem Key Theorems",
+      "content": "Peterson algorithm mutual exclusion proof, Dining Philosophers semaphore solution, Bankers algorithm safety state check.",
+      "createdAt": 30,
+      "updatedAt": 30
+    },
+    {
+      "id": "cmx4ulixl0030v14tn7tmezdq",
+      "userId": "usr_student_demo",
+      "title": "Library Book Due Date",
+      "content": "Return Computer Networks 5th Edition by Tanenbaum before Friday 4 PM.",
+      "createdAt": 31,
+      "updatedAt": 31
+    },
+    {
+      "id": "cmx4ulixm0032v14tvknxf3lh",
+      "userId": "usr_prof_demo",
+      "title": "Lab 3 Hardware Upgrade",
+      "content": "Coordinate with CITM for additional RAM sticks in CS Lab 3 machines.",
+      "createdAt": 31,
+      "updatedAt": 31
+    }
+  ],
+  "Link": [
+    {
+      "id": "cmx4ulixm0034v14tqbauwf70",
+      "userId": "usr_student_demo",
+      "title": "Webkiosk Portal",
+      "url": "https://webkiosk.thapar.edu",
+      "createdAt": 32
+    },
+    {
+      "id": "cmx4ulixn0036v14tw308zupu",
+      "userId": "usr_student_demo",
+      "title": "Central Library Catalogue",
+      "url": "https://library.thapar.edu",
+      "createdAt": 32
+    },
+    {
+      "id": "cmx4ulixn0038v14tlwih7dc3",
+      "userId": "usr_prof_demo",
+      "title": "Faculty Research Gateway",
+      "url": "https://faculty.thapar.edu",
+      "createdAt": 33
+    }
+  ],
+  "FileUpload": [
+    {
+      "id": "cmx4ulixn003av14tddrmnxro",
+      "ownerId": "usr_student_demo",
+      "fileName": "Operating_Systems_Syllabus.pdf",
+      "url": "/uploads/sample_project_synopsis.pdf",
+      "sizeBytes": 1468000,
+      "mimeType": "application/pdf",
+      "createdAt": 33
+    },
+    {
+      "id": "cmx4ulixo003cv14tohdazi2z",
+      "ownerId": "usr_student_demo",
+      "fileName": "CN_Socket_Programming_Guide.pdf",
+      "url": "/uploads/sample_project_synopsis.pdf",
+      "sizeBytes": 2936000,
+      "mimeType": "application/pdf",
+      "createdAt": 34
+    },
+    {
+      "id": "cmx4ulixq003ev14tenxmo3iu",
+      "ownerId": "usr_prof_demo",
+      "fileName": "UCS405_Lecture_Syllabus_2026.pdf",
+      "url": "/uploads/sample_project_synopsis.pdf",
+      "sizeBytes": 3355000,
+      "mimeType": "application/pdf",
+      "createdAt": 35
+    }
+  ],
+  "Resource": [],
+  "Notification": [
+    {
+      "id": "cmx4ulixr003gv14txfugry6j",
+      "userId": "usr_student_demo",
+      "type": "REQUEST",
+      "title": "Meeting Confirmed",
+      "message": "Dr. Rajesh Kumar accepted your consultation request for Nov 30 at 3:30 PM in Cabin C-314.",
+      "link": "/requests",
+      "isRead": false,
+      "createdAt": 36
+    },
+    {
+      "id": "cmx4ulixs003iv14tubxya93b",
+      "userId": "usr_student_demo",
+      "type": "INFO",
+      "title": "MST Datesheet Published",
+      "message": "Dean Academic Affairs announced Mid-Sem exam schedules.",
+      "link": "/calendar",
+      "isRead": true,
+      "createdAt": 37
+    },
+    {
+      "id": "cmx4ulixs003kv14tg7l0a53x",
+      "userId": "usr_prof_demo",
+      "type": "REQUEST",
+      "title": "New Meeting Request",
+      "message": "Priya Narang submitted a request for Dec 02, 4:20 PM regarding Distributed Systems.",
+      "link": "/requests",
+      "isRead": false,
+      "createdAt": 38
+    }
+  ],
+  "AuditLog": [
+    {
+      "id": "cmx4ulixt003mv14tm63c4rpd",
+      "actorId": "usr_admin_demo",
+      "actorName": "Dean Academic Administration",
+      "actorRole": "ADMIN",
+      "action": "SYSTEM_CONFIG",
+      "entity": "Department",
+      "entityId": null,
+      "details": "{\"message\":\"Initialized 10 Academic Departments\"}",
+      "createdAt": 38
+    },
+    {
+      "id": "cmx4ulixt003ov14tz2kqwuu1",
+      "actorId": "usr_prof_demo",
+      "actorName": "Dr. Rajesh Kumar",
+      "actorRole": "PROFESSOR",
+      "action": "REQUEST_ACCEPTED",
+      "entity": "MeetingRequest",
+      "entityId": "req-1",
+      "details": "{\"message\":\"Accepted meeting request with Sumit Bansal\"}",
+      "createdAt": 39
+    },
+    {
+      "id": "cmx4ulixu003qv14tkg6lh0sc",
+      "actorId": "usr_student_demo",
+      "actorName": "Sumit Bansal",
+      "actorRole": "STUDENT",
+      "action": "REQUEST_CREATED",
+      "entity": "MeetingRequest",
+      "entityId": "req-2",
+      "details": "{\"message\":\"Requested project discussion with Dr. Sunita Bansal\"}",
+      "createdAt": 39
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Example Terraform Variables for AWS Deployment
+# Copy to terraform.tfvars and adjust as needed.
+# Secrets (db_password, jwt_secret, admin_password) are auto-generated securely if left blank.
+
+aws_region         = "ap-south-1"
+environment        = "production"
+enable_nat_gateway = false
+admin_email        = "admin@tiet-sync.edu"
